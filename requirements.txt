@@ -1,0 +1,6 @@
+# No external packages required for the simple keyword-based version
+# Optional: scikit-learn, pandas if you later want to build a statistical classifier
+scikit-learn
+pandas
+matplotlib
+streamlit

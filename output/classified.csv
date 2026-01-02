@@ -1,0 +1,16 @@
+email_text,category,tip
+Thank you for applying. We have filled the position and will not be moving forward with your application. ,Position Filled,Apply earlier and to multiple openings; set alerts for postings.
+"We were impressed by your background, but we have chosen candidates whose experience better matches this specific role. ",Better Fit,Tailor your resume and cover letter to match the team's required skills and projects.
+"Unfortunately, we cannot offer you a place in the internship this cycle due to limited slots. ",Position Filled,Apply earlier and to multiple openings; set alerts for postings.
+"After careful review, we decided to proceed with applicants who have more relevant experience in software development. ",Lack of Experience,Apply for unpaid short internships or work on small projects to gain relevant experience and add concrete examples to your resume.
+Thank you for your interest; at this time we are looking for candidates with stronger programming skills. ,Skills Mismatch,Work on Python & SQL projects and practice the technologies listed in job descriptions.
+"We are not able to sponsor work authorization for interns, so we cannot proceed with your application. ",Work Authorization,Clarify visa/authorization status or apply to employers that sponsor interns.
+Your application was late and the cohort is already full. We encourage you to apply next term. ,Position Filled,Apply earlier and to multiple openings; set alerts for postings.
+We received many qualified applications and selected those who more closely match the job requirements. ,Better Fit,Tailor your resume and cover letter to match the team's required skills and projects.
+"Although your profile is strong, we felt another candidate was a better fit for the team. ",Better Fit,Tailor your resume and cover letter to match the team's required skills and projects.
+Due to budget constraints we cannot add more interns this season. ,Budget/Capacity,"Apply to more companies and alternative programs (unpaid short internships, volunteer projects)."
+This role requires prior research experience which we didn't see in your application. ,Lack of Experience,Apply for unpaid short internships or work on small projects to gain relevant experience and add concrete examples to your resume.
+We appreciate your interest but we decided to move forward with internal candidates. ,Internal Hire,Build relationships (network) inside target organizations and apply to public postings too.
+We're moving forward with applicants whose skillset aligns more with the project's tech stack. ,Skills Mismatch,Work on Python & SQL projects and practice the technologies listed in job descriptions.
+Your application does not meet the minimum qualifications for this internship. ,Lack of Experience,Apply for unpaid short internships or work on small projects to gain relevant experience and add concrete examples to your resume.
+"Thanks for applying. Unfortunately, we won't be offering you a position at this time.",General Rejection,"Request feedback, improve resume and interview prep, and apply broadly to increase chances."
